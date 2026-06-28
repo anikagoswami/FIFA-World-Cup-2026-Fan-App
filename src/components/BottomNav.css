@@ -1,0 +1,70 @@
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: var(--nav-height);
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  z-index: 100;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  color: var(--text-muted);
+  transition: color 0.15s ease;
+  min-width: 52px;
+}
+
+.nav-item:hover {
+  color: var(--text-secondary);
+}
+
+.nav-item--active {
+  background: linear-gradient(135deg, #e63329, #f5c518);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* SVG inside active nav items can't use text-fill trick — keep a fallback color */
+.nav-item--active .nav-icon {
+  color: #e8761a;
+  -webkit-text-fill-color: initial;
+}
+
+.nav-item--post {
+  background: linear-gradient(135deg, #e63329 0%, #f5c518 100%);
+  color: #fff;
+  border-radius: 14px;
+  padding: 10px 18px;
+  margin-bottom: 4px;
+}
+
+.nav-item--post:hover {
+  background: linear-gradient(135deg, #cc2920 0%, #d9a900 100%);
+  color: #fff;
+}
+
+.nav-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+
+.nav-label {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}

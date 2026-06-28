@@ -1,0 +1,235 @@
+.post-screen {
+  position: fixed;
+  top: var(--top-bar-height);
+  bottom: var(--nav-height);
+  left: 0;
+  right: 0;
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header */
+.post-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+.post-cancel {
+  font-size: 15px;
+  color: var(--text-secondary);
+  padding: 6px 0;
+}
+
+.post-submit {
+  font-size: 14px;
+  font-weight: 700;
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+  border-radius: 20px;
+  padding: 8px 20px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.post-submit--active {
+  background: linear-gradient(90deg, #e63329, #f5c518);
+  color: #fff;
+}
+
+/* Body */
+.post-body {
+  display: flex;
+  gap: 12px;
+  padding: 16px 16px 0;
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.post-avatar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.post-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.post-avatar--placeholder {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+}
+
+.post-thread-line {
+  width: 2px;
+  flex: 1;
+  background: var(--border);
+  margin-top: 8px;
+  border-radius: 1px;
+  min-height: 20px;
+}
+
+.post-content-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.post-author-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+  padding-top: 2px;
+}
+
+.post-textarea {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-size: 17px;
+  line-height: 1.5;
+  resize: none;
+  width: 100%;
+  min-height: 80px;
+  caret-color: var(--red);
+}
+
+.post-textarea::placeholder {
+  color: var(--text-muted);
+}
+
+/* Media grid */
+.post-media-grid {
+  display: grid;
+  gap: 3px;
+  border-radius: 12px;
+  overflow: hidden;
+  max-height: 280px;
+}
+
+.post-media-grid--1 { grid-template-columns: 1fr; }
+.post-media-grid--2 { grid-template-columns: 1fr 1fr; }
+.post-media-grid--3 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+.post-media-grid--4 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+
+.post-media-grid--3 .post-media-item:first-child {
+  grid-row: 1 / 3;
+}
+
+.post-media-item {
+  position: relative;
+  overflow: hidden;
+  min-height: 100px;
+}
+
+.post-media-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.post-media-remove {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.7);
+  color: #fff;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* Divider */
+.post-divider {
+  height: 1px;
+  background: var(--border-subtle);
+  margin: 0 16px;
+  flex-shrink: 0;
+}
+
+/* Toolbar */
+.post-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px 14px;
+  flex-shrink: 0;
+}
+
+.post-toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.post-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.post-tool-btn {
+  color: var(--blue);
+  padding: 8px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  transition: background 0.15s;
+}
+
+.post-tool-btn:hover {
+  background: rgba(26, 120, 194, 0.12);
+}
+
+.post-tool-btn:disabled {
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+/* Char ring */
+.char-ring {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+}
+
+.char-count {
+  position: absolute;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.char-count--danger {
+  color: var(--red);
+}

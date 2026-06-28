@@ -1,0 +1,385 @@
+.profile-screen {
+  padding-bottom: 40px;
+}
+
+/* Banner */
+.profile-banner {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  background: #0d0d0d;
+}
+
+.profile-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  background: #0d0d0d;
+}
+
+.profile-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.85) 100%);
+}
+
+.profile-settings-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: rgba(0,0,0,0.5);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  padding: 7px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  backdrop-filter: blur(4px);
+}
+
+/* Avatar */
+.profile-avatar-row {
+  display: flex;
+  justify-content: center;
+  margin-top: -44px;
+  position: relative;
+  z-index: 10;
+}
+
+.profile-avatar-wrap {
+  border: 3px solid var(--bg-primary);
+  border-radius: 50%;
+}
+
+.profile-avatar {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.profile-avatar--placeholder {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+}
+
+/* Info block */
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 20px 0;
+  gap: 6px;
+}
+
+.profile-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.profile-username {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.profile-bio {
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-align: center;
+  line-height: 1.5;
+  margin-top: 4px;
+  max-width: 280px;
+}
+
+/* Status */
+.status-bubble {
+  margin-top: 6px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 7px 14px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  max-width: 260px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--green);
+  flex-shrink: 0;
+}
+
+.status-text {
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+.status-placeholder {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.status-editor {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.status-input {
+  background: var(--bg-card);
+  border: 1px solid var(--red);
+  border-radius: 20px;
+  color: var(--text-primary);
+  font-size: 13px;
+  padding: 9px 16px;
+  outline: none;
+  width: 100%;
+}
+
+.status-editor-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.status-cancel {
+  font-size: 13px;
+  color: var(--text-muted);
+  padding: 6px 12px;
+}
+
+.status-post {
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--red);
+  border-radius: 8px;
+  padding: 6px 16px;
+}
+
+/* Stats */
+.profile-stats {
+  display: flex;
+  gap: 28px;
+  margin-top: 6px;
+}
+
+.profile-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.profile-stat-num {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.profile-stat-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Edit btn */
+.profile-edit-btn {
+  margin-top: 10px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 9px 28px;
+  letter-spacing: 0.5px;
+}
+
+/* Sections */
+.profile-section {
+  margin: 20px 16px 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 14px 16px;
+}
+
+.profile-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.profile-section-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.profile-section-edit {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.profile-city {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.profile-section-empty {
+  margin: 12px 16px 0;
+  width: calc(100% - 32px);
+  background: var(--bg-card);
+  border: 1.5px dashed var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  font-size: 13px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* Fav chips */
+.fav-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fav-chip {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 6px 12px 6px 6px;
+}
+
+.fav-chip-img {
+  width: 36px;
+  height: 26px;
+  object-fit: contain;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.fav-chip-img--round {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.fav-chip-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.fav-chip {
+  padding: 6px 14px 6px 6px;
+  gap: 9px;
+}
+
+.fav-chip-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Watchlist */
+.watchlist-count-badge {
+  background: var(--yellow);
+  color: #000;
+  font-size: 11px;
+  font-weight: 800;
+  border-radius: 10px;
+  padding: 2px 7px;
+}
+
+.profile-watchlist {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wl-item {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.wl-item-teams {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.wl-flag {
+  width: 28px;
+  height: 20px;
+  object-fit: contain;
+  border-radius: 2px;
+}
+
+.wl-vs {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.wl-item-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.wl-date {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.wl-time {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--yellow);
+}
+
+.wl-group {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
